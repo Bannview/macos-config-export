@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+
+open -na Ghostty.app --args \
+  --working-directory="$HOME" \
+  -e /bin/zsh -lc 'exec aerc'

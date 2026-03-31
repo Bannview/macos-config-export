@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+
+if [ "$#" -ne 1 ]; then
+  echo "usage: aerc-gmail-pass you@gmail.com" >&2
+  exit 1
+fi
+
+account="$1"
+service="aerc-gmail-app-password"
+
+security find-generic-password -a "$account" -s "$service" -w
